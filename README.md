@@ -1,5 +1,5 @@
 # ProgrammingBlueprint
-# Name is BpCD
+# Name is BpCD(Blueprint Coding and Decomposition)
 
 
 There is I am making a special Blueprint for programming languages. 
